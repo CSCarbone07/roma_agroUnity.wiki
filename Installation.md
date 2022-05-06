@@ -1,14 +1,14 @@
 Welcome to the AgroUnity wiki!
 
-# Installation Guide
+# Unity installation with Unity Hub
 
 AgroUnity is a Unity project. Thus you need to install Unity, download our project and open it with Unity.
 
-## Unity installation with Unity Hub
-
-### Installing Unity Hub
+## Installing Unity Hub
 
 The Unity Hub app is the easiest way to install Unity in Linux. 
+
+### Install with app image (Recommended)
 
 You can download the .AppImage **(my preferred method because, which is a portable image you can open right away)** at:
 
@@ -20,11 +20,13 @@ To open Unity Hub just open the downloaded image. If the image won't open make s
 sudo chmod +x UnityHub.AppImage
 ```
 
-If you prefer to install Unity Hub using the terminal follow the instructions at
+### Install with terminal
+
+If you prefer to install Unity Hub using the terminal, follow the instructions at
 
 https://docs.unity3d.com/hub/manual/InstallHub.html#install-hub-linux
 
-### Activate and install Unity
+## Activate and install Unity
 
 Once you open Unity Hub, installing Unity is very straightforward. The steps needed are:
 1. Make sure you are in the preferences tab (clicking the gear icon on the upper right)
@@ -34,7 +36,7 @@ Once you open Unity Hub, installing Unity is very straightforward. The steps nee
 5. Go to the installs tab on the left and click on "_add_" in the upper right corner
 6. Make sure to install the Unity 2020.x.xxxx (LTS) version
 
-## Get the AgroUnity project
+# Get the AgroUnity project
 
 Clone our project in your directory of preference
 
