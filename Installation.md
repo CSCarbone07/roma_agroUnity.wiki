@@ -2,7 +2,7 @@ Welcome to the AgroUnity wiki!
 
 # Unity installation with Unity Hub
 
-AgroUnity is a Unity project. Thus you need to install Unity, download our project and open it with Unity.
+AgroUnity is a Unity project. Thus you need to install Unity to use this project.
 
 ## Installing Unity Hub
 
